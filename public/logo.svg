@@ -1,0 +1,16 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pit Cleaning Pros logo">
+  <rect width="256" height="256" rx="30" fill="#0E1417"/>
+  <rect x="8" y="8" width="240" height="240" rx="24" fill="none" stroke="#24343D" stroke-width="3"/>
+  <!-- hazard chevrons -->
+  <path d="M40 210 L64 186 M72 210 L96 186 M104 210 L128 186" stroke="#FFB020" stroke-width="8" stroke-linecap="round" opacity="0.5"/>
+  <!-- tank body -->
+  <rect x="60" y="70" width="112" height="96" rx="20" fill="#162128" stroke="#33474F" stroke-width="4"/>
+  <rect x="76" y="96" width="80" height="12" rx="6" fill="#4A90B8"/>
+  <rect x="76" y="120" width="80" height="10" rx="5" fill="#2C6A8F"/>
+  <rect x="76" y="140" width="54" height="10" rx="5" fill="#33474F"/>
+  <!-- inlet hatch -->
+  <rect x="96" y="52" width="40" height="24" rx="12" fill="#FFB020"/>
+  <!-- vacuum hose sweeping up-right -->
+  <path d="M172 118 C202 108 210 78 196 58 C188 46 172 44 162 52" stroke="#B6F04A" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <circle cx="196" cy="58" r="10" fill="#B6F04A"/>
+</svg>

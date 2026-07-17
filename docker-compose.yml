@@ -1,0 +1,15 @@
+services:
+  pitcleaningpros:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: pitcleaningpros:latest
+    container_name: pitcleaningpros
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      NEXT_PUBLIC_SITE_URL: https://pitcleaningpros.com
+      PORT: 3000
+      HOSTNAME: 0.0.0.0
+    ports:
+      - "3000:3000"
